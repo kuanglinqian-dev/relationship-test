@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f0e9" />
+  <title>关系去留评估｜给正在犹豫的你</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" id="top">
+      <div class="eyebrow">RELATIONSHIP CHECK-IN · 01</div>
+      <h1>这段关系，<br><em>还值得继续吗？</em></h1>
+      <p class="hero-copy">这不是一份替你做决定的测试。它只是帮你把那些被情绪盖住的感受，安静地摊开来看一看。</p>
+      <button class="primary hero-cta" data-start>开始评估 <span>↗</span></button>
+      <div class="hero-note"><span class="dot"></span> 约需 3–5 分钟　·　没有“标准答案”</div>
+      <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="quiz-section hidden" id="quiz">
+      <div class="quiz-head">
+        <div><span class="eyebrow">CHECK-IN</span><span class="question-count" id="questionCount">01 / 12</span></div>
+        <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      </div>
+      <div class="question-card" id="questionCard"></div>
+      <div class="quiz-actions">
+        <button class="text-btn" id="prevBtn">← 上一题</button>
+        <button class="primary" id="nextBtn">下一题 <span>→</span></button>
+      </div>
+      <p class="privacy-note">你的回答只保存在当前浏览器，不会上传或发送给任何人。</p>
+    </section>
+
+    <section class="result-section hidden" id="result">
+      <div class="result-top"><span class="eyebrow">YOUR REFLECTION</span><span class="result-date" id="resultDate"></span></div>
+      <div class="result-intro"><h2 id="resultTitle"></h2><p id="resultSubtitle"></p></div>
+      <div class="score-panel"><div class="score-ring" id="scoreRing"><strong id="scoreNumber">0</strong><small>/ 100</small></div><div><span class="score-label">关系状态倾向</span><h3 id="resultLabel"></h3><p id="resultSummary"></p></div></div>
+      <div class="insight-grid" id="insightGrid"></div>
+      <div class="advice-card"><span class="advice-mark">“</span><h3>给现在的你</h3><p id="adviceText"></p></div>
+      <div class="result-actions"><button class="primary" id="restartBtn">重新评估 <span>↗</span></button><button class="text-btn" id="reviewBtn">查看我的回答</button></div>
+      <p class="disclaimer">这份结果只是自我觉察工具，不是心理诊断，也不能替代你对安全、尊重与现实处境的判断。如果关系中存在威胁、控制或暴力，请优先寻求可信任的人和专业支持。</p>
+    </section>
+
+    <footer>made for the honest in-between <span>✦</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
